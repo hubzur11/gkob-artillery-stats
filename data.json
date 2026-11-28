@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T17:56:11.322Z",
+  "lastUpdated": "2026-11-28T23:19:02.045Z",
   "dailyDate": "2026-11-28",
   "monthlyDate": "2026-11",
   "daily": {
@@ -68,6 +68,7 @@
     "528775028": 1341,
     "530651811": 1286,
     "533428061": 3153,
+    "533791677": 2301,
     "536123455": 284,
     "537839824": 443,
     "538047750": 5031,
@@ -166,6 +167,7 @@
     "528775028": 1336,
     "530651811": 1286,
     "533428061": 3077,
+    "533791677": 2301,
     "536123455": 284,
     "537839824": 443,
     "538047750": 5031,
@@ -268,8 +270,8 @@
       "id": 500380178,
       "name": "thazz_",
       "role_i18n": "Szer.",
-      "battles": 9618,
-      "winrate": 49.85443959243086,
+      "battles": 9622,
+      "winrate": 49.875285803367284,
       "avgDmg": 1095,
       "topSpg": {
         "name": "SU-8",
@@ -645,8 +647,8 @@
       "id": 502604499,
       "name": "Binio_1978",
       "role_i18n": "Szer.",
-      "battles": 7493,
-      "winrate": 51.78166288535967,
+      "battles": 7498,
+      "winrate": 51.787143238196855,
       "avgDmg": 1227,
       "topSpg": {
         "name": "M53/M55",
@@ -832,9 +834,9 @@
       "id": 506116362,
       "name": "warzywo359",
       "role_i18n": "Szer.",
-      "battles": 4013,
-      "winrate": 48.6419137802143,
-      "avgDmg": 978,
+      "battles": 4019,
+      "winrate": 48.69370490171684,
+      "avgDmg": 979,
       "topSpg": {
         "name": "B-C 155 55",
         "tier": 9,
@@ -984,13 +986,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3153,
-      "winrate": 52.26768157310499,
+      "battles": 3155,
+      "winrate": 52.266244057052305,
       "avgDmg": 1395,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 602
+        "battles": 604
       }
     },
     {
@@ -1062,8 +1064,8 @@
       "id": 528775028,
       "name": "zati31",
       "role_i18n": "Szer.",
-      "battles": 1341,
-      "winrate": 51.1558538404176,
+      "battles": 1342,
+      "winrate": 51.1177347242921,
       "avgDmg": 682,
       "topSpg": {
         "name": "M44",
@@ -1241,6 +1243,19 @@
       }
     },
     {
+      "id": 533791677,
+      "name": "_K4MP3R12_1_",
+      "role_i18n": "Rekrut",
+      "battles": 2301,
+      "winrate": 49.97827031725337,
+      "avgDmg": 962,
+      "topSpg": {
+        "name": "Conqueror GC",
+        "tier": 10,
+        "battles": 237
+      }
+    },
+    {
       "id": 501001663,
       "name": "jang1",
       "role_i18n": "Dowódca",
@@ -1322,8 +1337,8 @@
       "id": 505811922,
       "name": "_Pif_Paf1978",
       "role_i18n": "Szer.",
-      "battles": 6773,
-      "winrate": 49.593976081500074,
+      "battles": 6774,
+      "winrate": 49.58665485680543,
       "avgDmg": 1316,
       "topSpg": {
         "name": "T92 HMC",
@@ -1348,13 +1363,13 @@
       "id": 580224482,
       "name": "Marcelsiq",
       "role_i18n": "Szer.",
-      "battles": 272,
-      "winrate": 44.48529411764706,
-      "avgDmg": 873,
+      "battles": 273,
+      "winrate": 44.68864468864469,
+      "avgDmg": 875,
       "topSpg": {
         "name": "212A",
         "tier": 9,
-        "battles": 92
+        "battles": 93
       }
     },
     {
