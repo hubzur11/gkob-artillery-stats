@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T09:45:36.632Z",
+  "lastUpdated": "2026-11-28T17:56:11.322Z",
   "dailyDate": "2026-11-28",
   "monthlyDate": "2026-11",
   "daily": {
@@ -671,9 +671,9 @@
       "id": 551910619,
       "name": "ZooMek19",
       "role_i18n": "Rekrut",
-      "battles": 442,
+      "battles": 446,
       "winrate": 50,
-      "avgDmg": 1517,
+      "avgDmg": 1524,
       "topSpg": {
         "name": "M53/M55",
         "tier": 9,
@@ -832,9 +832,9 @@
       "id": 506116362,
       "name": "warzywo359",
       "role_i18n": "Szer.",
-      "battles": 4010,
-      "winrate": 48.65336658354115,
-      "avgDmg": 979,
+      "battles": 4013,
+      "winrate": 48.6419137802143,
+      "avgDmg": 978,
       "topSpg": {
         "name": "B-C 155 55",
         "tier": 9,
@@ -1036,13 +1036,13 @@
       "id": 501893996,
       "name": "mateusz_duster_hunter",
       "role_i18n": "Szer.",
-      "battles": 12513,
-      "winrate": 56.23751298649404,
+      "battles": 12515,
+      "winrate": 56.24450659208949,
       "avgDmg": 1466,
       "topSpg": {
         "name": "Obj. 261",
         "tier": 10,
-        "battles": 5718
+        "battles": 5719
       }
     },
     {
