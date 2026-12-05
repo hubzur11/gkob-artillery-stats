@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T12:54:08.850Z",
+  "lastUpdated": "2026-12-05T21:07:26.195Z",
   "dailyDate": "2026-12-05",
   "monthlyDate": "2026-12",
   "daily": {
@@ -355,9 +355,9 @@
       "id": 512665137,
       "name": "marek98765432",
       "role_i18n": "Szer.",
-      "battles": 3724,
-      "winrate": 52.33619763694952,
-      "avgDmg": 1087,
+      "battles": 3727,
+      "winrate": 52.3209015293802,
+      "avgDmg": 1086,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
@@ -1010,8 +1010,8 @@
       "id": 501893996,
       "name": "mateusz_duster_hunter",
       "role_i18n": "Szer.",
-      "battles": 12523,
-      "winrate": 56.24850275493093,
+      "battles": 12524,
+      "winrate": 56.244011497923985,
       "avgDmg": 1466,
       "topSpg": {
         "name": "Obj. 261",
