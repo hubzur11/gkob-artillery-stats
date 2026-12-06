@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T11:29:18.693Z",
+  "lastUpdated": "2026-12-06T19:50:36.167Z",
   "dailyDate": "2026-12-06",
   "monthlyDate": "2026-12",
   "daily": {
@@ -95,6 +95,7 @@
     "682762344": 487,
     "692267389": 20,
     "697169137": 0,
+    "708807800": 39,
     "714161174": 28,
     "720440831": 0
   },
@@ -191,6 +192,7 @@
     "682762344": 480,
     "692267389": 20,
     "697169137": 0,
+    "708807800": 39,
     "714161174": 28,
     "720440831": 0
   },
@@ -446,13 +448,13 @@
       "id": 682762344,
       "name": "nobek_czolgista",
       "role_i18n": "Rekrut",
-      "battles": 487,
-      "winrate": 53.59342915811089,
-      "avgDmg": 1260,
+      "battles": 491,
+      "winrate": 53.56415478615071,
+      "avgDmg": 1261,
       "topSpg": {
         "name": "M53/M55",
         "tier": 9,
-        "battles": 107
+        "battles": 111
       }
     },
     {
@@ -466,6 +468,19 @@
         "name": "S-51",
         "tier": 7,
         "battles": 269
+      }
+    },
+    {
+      "id": 708807800,
+      "name": "Furcia",
+      "role_i18n": "Rekrut",
+      "battles": 39,
+      "winrate": 51.28205128205128,
+      "avgDmg": 644,
+      "topSpg": {
+        "name": "SU-8",
+        "tier": 6,
+        "battles": 21
       }
     },
     {
@@ -945,13 +960,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3158,
-      "winrate": 52.27992400253325,
+      "battles": 3159,
+      "winrate": 52.29503007280785,
       "avgDmg": 1396,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 607
+        "battles": 608
       }
     },
     {
@@ -1374,8 +1389,8 @@
       "id": 502567417,
       "name": "Toudi_",
       "role_i18n": "Szer.",
-      "battles": 7210,
-      "winrate": 52.552011095700415,
+      "battles": 7212,
+      "winrate": 52.551303383250136,
       "avgDmg": 1548,
       "topSpg": {
         "name": "Conqueror GC",
