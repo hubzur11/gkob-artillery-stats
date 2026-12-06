@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T02:57:35.396Z",
+  "lastUpdated": "2026-12-06T11:29:18.693Z",
   "dailyDate": "2026-12-06",
   "monthlyDate": "2026-12",
   "daily": {
@@ -628,8 +628,8 @@
       "id": 502604499,
       "name": "Binio_1978",
       "role_i18n": "Szer.",
-      "battles": 7524,
-      "winrate": 51.78096757044125,
+      "battles": 7526,
+      "winrate": 51.767207015678984,
       "avgDmg": 1227,
       "topSpg": {
         "name": "M53/M55",
