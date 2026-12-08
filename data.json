@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T11:37:30.503Z",
+  "lastUpdated": "2026-12-08T23:01:51.873Z",
   "dailyDate": "2026-12-08",
   "monthlyDate": "2026-12",
   "daily": {
@@ -359,8 +359,8 @@
       "id": 512665137,
       "name": "marek98765432",
       "role_i18n": "Szer.",
-      "battles": 3728,
-      "winrate": 52.333690987124456,
+      "battles": 3730,
+      "winrate": 52.33243967828418,
       "avgDmg": 1086,
       "topSpg": {
         "name": "T92 HMC",
@@ -988,8 +988,8 @@
       "id": 543715681,
       "name": "PolowicZ_IGL",
       "role_i18n": "Rekrut",
-      "battles": 2410,
-      "winrate": 52.57261410788382,
+      "battles": 2411,
+      "winrate": 52.592285358772294,
       "avgDmg": 1166,
       "topSpg": {
         "name": "SU-14-1",
@@ -1040,13 +1040,13 @@
       "id": 501893996,
       "name": "mateusz_duster_hunter",
       "role_i18n": "Szer.",
-      "battles": 12526,
-      "winrate": 56.24301452977806,
+      "battles": 12528,
+      "winrate": 56.23403575989783,
       "avgDmg": 1466,
       "topSpg": {
         "name": "Obj. 261",
         "tier": 10,
-        "battles": 5724
+        "battles": 5725
       }
     },
     {
