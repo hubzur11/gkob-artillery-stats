@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T01:07:34.062Z",
+  "lastUpdated": "2026-12-12T16:27:18.678Z",
   "dailyDate": "2026-12-12",
   "monthlyDate": "2026-12",
   "daily": {
@@ -37,7 +37,7 @@
     "505811922": 6776,
     "505964316": 569,
     "506043609": 6396,
-    "506685964": 0,
+    "506685964": 3197,
     "507500799": 487,
     "507762126": 3951,
     "509343868": 3737,
@@ -235,10 +235,14 @@
       "id": 506685964,
       "name": "patijass",
       "role_i18n": "Oficer bojowy",
-      "battles": 0,
-      "winrate": 0,
-      "avgDmg": 0,
-      "topSpg": null
+      "battles": 3197,
+      "winrate": 47.73224898342196,
+      "avgDmg": 748,
+      "topSpg": {
+        "name": "Obj. 261",
+        "tier": 10,
+        "battles": 320
+      }
     },
     {
       "id": 571566095,
@@ -270,8 +274,8 @@
       "id": 500380178,
       "name": "thazz_",
       "role_i18n": "Szer.",
-      "battles": 9648,
-      "winrate": 49.89635157545605,
+      "battles": 9651,
+      "winrate": 49.90156460470418,
       "avgDmg": 1098,
       "topSpg": {
         "name": "SU-8",
@@ -673,8 +677,8 @@
       "id": 502604499,
       "name": "Binio_1978",
       "role_i18n": "Szer.",
-      "battles": 7548,
-      "winrate": 51.73555908850026,
+      "battles": 7551,
+      "winrate": 51.75473447225533,
       "avgDmg": 1227,
       "topSpg": {
         "name": "M53/M55",
@@ -1445,13 +1449,13 @@
       "id": 502567417,
       "name": "Toudi_",
       "role_i18n": "Szer.",
-      "battles": 7214,
-      "winrate": 52.536734128084284,
+      "battles": 7216,
+      "winrate": 52.536031042128606,
       "avgDmg": 1548,
       "topSpg": {
         "name": "Conqueror GC",
         "tier": 10,
-        "battles": 1289
+        "battles": 1290
       }
     },
     {
