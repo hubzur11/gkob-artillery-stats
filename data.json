@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T16:15:54.194Z",
+  "lastUpdated": "2026-12-17T20:56:26.329Z",
   "dailyDate": "2026-12-17",
   "monthlyDate": "2026-12",
   "daily": {
@@ -360,7 +360,7 @@
     {
       "id": 500508215,
       "name": "Kachel123",
-      "role_i18n": "Rezerwista",
+      "role_i18n": "Szer.",
       "battles": 8349,
       "winrate": 50.664750269493354,
       "avgDmg": 1429,
@@ -1211,8 +1211,8 @@
       "id": 542000050,
       "name": "komikacz69",
       "role_i18n": "Szer.",
-      "battles": 2086,
-      "winrate": 52.10930009587727,
+      "battles": 2087,
+      "winrate": 52.08433157642549,
       "avgDmg": 999,
       "topSpg": {
         "name": "Obj. 261",
