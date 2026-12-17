@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T09:29:46.707Z",
+  "lastUpdated": "2026-12-17T16:15:54.194Z",
   "dailyDate": "2026-12-17",
   "monthlyDate": "2026-12",
   "daily": {
@@ -734,8 +734,8 @@
       "id": 509860088,
       "name": "GinekologTwojejStarej",
       "role_i18n": "Szer.",
-      "battles": 4793,
-      "winrate": 49.17588149384519,
+      "battles": 4794,
+      "winrate": 49.18648310387985,
       "avgDmg": 997,
       "topSpg": {
         "name": "G.W. Panther",
