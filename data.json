@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T18:37:55.633Z",
+  "lastUpdated": "2026-12-18T22:38:01.477Z",
   "dailyDate": "2026-12-18",
   "monthlyDate": "2026-12",
   "daily": {
@@ -426,13 +426,13 @@
       "id": 682762344,
       "name": "nobek_czolgista",
       "role_i18n": "Rekrut",
-      "battles": 492,
-      "winrate": 53.45528455284553,
-      "avgDmg": 1263,
+      "battles": 493,
+      "winrate": 53.54969574036511,
+      "avgDmg": 1266,
       "topSpg": {
         "name": "M53/M55",
         "tier": 9,
-        "battles": 112
+        "battles": 113
       }
     },
     {
@@ -734,9 +734,9 @@
       "id": 509860088,
       "name": "GinekologTwojejStarej",
       "role_i18n": "Szer.",
-      "battles": 4794,
-      "winrate": 49.18648310387985,
-      "avgDmg": 997,
+      "battles": 4795,
+      "winrate": 49.1970802919708,
+      "avgDmg": 998,
       "topSpg": {
         "name": "G.W. Panther",
         "tier": 7,
