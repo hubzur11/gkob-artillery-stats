@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T13:49:29.834Z",
+  "lastUpdated": "2026-12-19T18:05:02.037Z",
   "dailyDate": "2026-12-19",
   "monthlyDate": "2026-12",
   "daily": {
@@ -977,9 +977,9 @@
       "id": 543715681,
       "name": "PolowicZ_IGL",
       "role_i18n": "Rekrut",
-      "battles": 2430,
-      "winrate": 52.63374485596708,
-      "avgDmg": 1169,
+      "battles": 2432,
+      "winrate": 52.63157894736842,
+      "avgDmg": 1170,
       "topSpg": {
         "name": "SU-14-1",
         "tier": 7,
