@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T18:05:02.037Z",
+  "lastUpdated": "2026-12-19T21:52:28.702Z",
   "dailyDate": "2026-12-19",
   "monthlyDate": "2026-12",
   "daily": {
@@ -269,7 +269,7 @@
     {
       "id": 500380178,
       "name": "thazz_",
-      "role_i18n": "Szer.",
+      "role_i18n": "Oficer bojowy",
       "battles": 9651,
       "winrate": 49.90156460470418,
       "avgDmg": 1098,
@@ -977,8 +977,8 @@
       "id": 543715681,
       "name": "PolowicZ_IGL",
       "role_i18n": "Rekrut",
-      "battles": 2432,
-      "winrate": 52.63157894736842,
+      "battles": 2434,
+      "winrate": 52.62941659819228,
       "avgDmg": 1170,
       "topSpg": {
         "name": "SU-14-1",
