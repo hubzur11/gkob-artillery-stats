@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T16:46:36.127Z",
+  "lastUpdated": "2026-12-20T20:28:42.651Z",
   "dailyDate": "2026-12-20",
   "monthlyDate": "2026-12",
   "daily": {
@@ -346,8 +346,8 @@
       "id": 512665137,
       "name": "marek98765432",
       "role_i18n": "Szer.",
-      "battles": 3732,
-      "winrate": 52.30439442658093,
+      "battles": 3734,
+      "winrate": 52.303160149973216,
       "avgDmg": 1086,
       "topSpg": {
         "name": "T92 HMC",
@@ -489,9 +489,9 @@
       "id": 580970642,
       "name": "PABLITTO_pk",
       "role_i18n": "Szer.",
-      "battles": 284,
-      "winrate": 48.23943661971831,
-      "avgDmg": 856,
+      "battles": 285,
+      "winrate": 48.07017543859649,
+      "avgDmg": 864,
       "topSpg": {
         "name": "S-51",
         "tier": 7,
