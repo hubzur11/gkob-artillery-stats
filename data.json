@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T06:50:06.960Z",
+  "lastUpdated": "2026-12-21T16:35:21.999Z",
   "dailyDate": "2026-12-21",
   "monthlyDate": "2026-12",
   "daily": {
@@ -242,13 +242,13 @@
       "id": 571566095,
       "name": "gk_kowal",
       "role_i18n": "Szer.",
-      "battles": 307,
-      "winrate": 50.4885993485342,
-      "avgDmg": 1201,
+      "battles": 311,
+      "winrate": 50.482315112540185,
+      "avgDmg": 1203,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 112
+        "battles": 116
       }
     },
     {
