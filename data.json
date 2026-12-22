@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:24:13.840Z",
+  "lastUpdated": "2026-12-22T13:25:58.889Z",
   "dailyDate": "2026-12-22",
   "monthlyDate": "2026-12",
   "daily": {
@@ -229,13 +229,13 @@
       "id": 506685964,
       "name": "patijass",
       "role_i18n": "Oficer bojowy",
-      "battles": 3197,
-      "winrate": 47.73224898342196,
-      "avgDmg": 748,
+      "battles": 3199,
+      "winrate": 47.733666770865895,
+      "avgDmg": 749,
       "topSpg": {
         "name": "Obj. 261",
         "tier": 10,
-        "battles": 320
+        "battles": 322
       }
     },
     {
