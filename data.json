@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T02:08:16.808Z",
+  "lastUpdated": "2026-12-25T09:51:48.163Z",
   "dailyDate": "2026-12-25",
   "monthlyDate": "2026-12",
   "daily": {
@@ -996,13 +996,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3172,
-      "winrate": 52.269861286254724,
+      "battles": 3173,
+      "winrate": 52.28490387645761,
       "avgDmg": 1400,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 618
+        "battles": 619
       }
     },
     {
