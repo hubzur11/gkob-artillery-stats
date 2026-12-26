@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T16:00:42.939Z",
+  "lastUpdated": "2026-12-26T20:02:00.280Z",
   "dailyDate": "2026-12-26",
   "monthlyDate": "2026-12",
   "daily": {
@@ -354,8 +354,8 @@
       "id": 512665137,
       "name": "marek98765432",
       "role_i18n": "Szer.",
-      "battles": 3740,
-      "winrate": 52.29946524064171,
+      "battles": 3741,
+      "winrate": 52.31221598503074,
       "avgDmg": 1086,
       "topSpg": {
         "name": "T92 HMC",
@@ -996,13 +996,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3213,
-      "winrate": 52.25645813881108,
+      "battles": 3216,
+      "winrate": 52.26990049751243,
       "avgDmg": 1407,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 643
+        "battles": 644
       }
     },
     {
@@ -1061,13 +1061,13 @@
       "id": 501893996,
       "name": "mateusz_duster_hunter",
       "role_i18n": "Szer.",
-      "battles": 12550,
-      "winrate": 56.24701195219124,
+      "battles": 12552,
+      "winrate": 56.246016571064374,
       "avgDmg": 1467,
       "topSpg": {
         "name": "Obj. 261",
         "tier": 10,
-        "battles": 5732
+        "battles": 5734
       }
     },
     {
