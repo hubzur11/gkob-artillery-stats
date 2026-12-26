@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T09:23:31.728Z",
+  "lastUpdated": "2026-12-26T16:00:42.939Z",
   "dailyDate": "2026-12-26",
   "monthlyDate": "2026-12",
   "daily": {
@@ -996,13 +996,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3198,
-      "winrate": 52.28267667292058,
-      "avgDmg": 1404,
+      "battles": 3213,
+      "winrate": 52.25645813881108,
+      "avgDmg": 1407,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 636
+        "battles": 643
       }
     },
     {
@@ -1022,8 +1022,8 @@
       "id": 501395299,
       "name": "rafiko",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 21696,
-      "winrate": 51.71921091445427,
+      "battles": 21698,
+      "winrate": 51.71444372753249,
       "avgDmg": 1219,
       "topSpg": {
         "name": "FV3805",
