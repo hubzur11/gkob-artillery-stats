@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T11:36:24.086Z",
+  "lastUpdated": "2026-12-27T17:48:10.503Z",
   "dailyDate": "2026-12-27",
   "monthlyDate": "2026-12",
   "daily": {
@@ -549,9 +549,9 @@
       "id": 573225140,
       "name": "Misiek17_2020",
       "role_i18n": "Szer.",
-      "battles": 414,
-      "winrate": 53.3816425120773,
-      "avgDmg": 510,
+      "battles": 420,
+      "winrate": 53.57142857142857,
+      "avgDmg": 530,
       "topSpg": {
         "name": "M12",
         "tier": 7,
