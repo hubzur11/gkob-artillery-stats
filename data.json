@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T17:48:10.503Z",
+  "lastUpdated": "2026-12-27T21:52:19.353Z",
   "dailyDate": "2026-12-27",
   "monthlyDate": "2026-12",
   "daily": {
@@ -549,9 +549,9 @@
       "id": 573225140,
       "name": "Misiek17_2020",
       "role_i18n": "Szer.",
-      "battles": 420,
-      "winrate": 53.57142857142857,
-      "avgDmg": 530,
+      "battles": 422,
+      "winrate": 53.79146919431279,
+      "avgDmg": 533,
       "topSpg": {
         "name": "M12",
         "tier": 7,
@@ -1035,8 +1035,8 @@
       "id": 501395299,
       "name": "rafiko",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 21698,
-      "winrate": 51.71444372753249,
+      "battles": 21700,
+      "winrate": 51.718894009216584,
       "avgDmg": 1219,
       "topSpg": {
         "name": "FV3805",
@@ -1061,13 +1061,13 @@
       "id": 501893996,
       "name": "mateusz_duster_hunter",
       "role_i18n": "Szer.",
-      "battles": 12552,
-      "winrate": 56.246016571064374,
+      "battles": 12557,
+      "winrate": 56.239547662658275,
       "avgDmg": 1467,
       "topSpg": {
         "name": "Obj. 261",
         "tier": 10,
-        "battles": 5734
+        "battles": 5736
       }
     },
     {
