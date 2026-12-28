@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T09:21:11.264Z",
+  "lastUpdated": "2026-12-28T20:37:14.693Z",
   "dailyDate": "2026-12-28",
   "monthlyDate": "2026-12",
   "daily": {
@@ -276,8 +276,8 @@
       "id": 500380178,
       "name": "thazz_",
       "role_i18n": "Oficer bojowy",
-      "battles": 9655,
-      "winrate": 49.922320041429316,
+      "battles": 9656,
+      "winrate": 49.91714995857498,
       "avgDmg": 1098,
       "topSpg": {
         "name": "SU-8",
@@ -549,9 +549,9 @@
       "id": 573225140,
       "name": "Misiek17_2020",
       "role_i18n": "Szer.",
-      "battles": 423,
-      "winrate": 53.90070921985816,
-      "avgDmg": 535,
+      "battles": 425,
+      "winrate": 53.88235294117647,
+      "avgDmg": 539,
       "topSpg": {
         "name": "M12",
         "tier": 7,
@@ -1009,13 +1009,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3220,
-      "winrate": 52.204968944099384,
+      "battles": 3222,
+      "winrate": 52.17256362507759,
       "avgDmg": 1409,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 648
+        "battles": 650
       }
     },
     {
@@ -1061,13 +1061,13 @@
       "id": 501893996,
       "name": "mateusz_duster_hunter",
       "role_i18n": "Szer.",
-      "battles": 12557,
-      "winrate": 56.239547662658275,
+      "battles": 12562,
+      "winrate": 56.24900493551982,
       "avgDmg": 1467,
       "topSpg": {
         "name": "Obj. 261",
         "tier": 10,
-        "battles": 5736
+        "battles": 5737
       }
     },
     {
@@ -1386,8 +1386,8 @@
       "id": 505811922,
       "name": "_Pif_Paf1978",
       "role_i18n": "Szer.",
-      "battles": 6777,
-      "winrate": 49.60897152132212,
+      "battles": 6778,
+      "winrate": 49.601652404839186,
       "avgDmg": 1316,
       "topSpg": {
         "name": "T92 HMC",
