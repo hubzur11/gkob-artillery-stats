@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T19:47:49.078Z",
-  "dailyDate": "2026-12-29",
+  "lastUpdated": "2026-12-30T01:10:55.053Z",
+  "dailyDate": "2026-12-30",
   "monthlyDate": "2026-12",
   "daily": {
     "500257019": 923,
@@ -19,7 +19,7 @@
     "502382396": 871,
     "502567417": 7217,
     "502604499": 7605,
-    "502664328": 2641,
+    "502664328": 0,
     "502782205": 8309,
     "503052768": 441,
     "503288344": 850,
@@ -35,14 +35,14 @@
     "505419948": 840,
     "505686358": 0,
     "505734672": 2602,
-    "505811922": 6778,
+    "505811922": 6780,
     "505964316": 569,
     "506043609": 6396,
     "506685964": 3199,
     "507500799": 487,
     "507762126": 3951,
     "508058347": 131,
-    "509343868": 3737,
+    "509343868": 0,
     "509568258": 434,
     "509860088": 4797,
     "510038020": 1617,
@@ -74,7 +74,7 @@
     "537839824": 443,
     "538047750": 5031,
     "542000050": 2087,
-    "542241836": 1527,
+    "542241836": 1528,
     "543160575": 3656,
     "543715681": 2460,
     "546702146": 51,
@@ -100,7 +100,7 @@
     "683889763": 221,
     "684339074": 136,
     "692267389": 20,
-    "697169137": 2,
+    "697169137": 7,
     "697950750": 2,
     "714161174": 28
   },
@@ -341,9 +341,9 @@
       "id": 542241836,
       "name": "wombat__maly",
       "role_i18n": "Szer.",
-      "battles": 1527,
-      "winrate": 47.87164374590701,
-      "avgDmg": 807,
+      "battles": 1528,
+      "winrate": 47.90575916230366,
+      "avgDmg": 808,
       "topSpg": {
         "name": "Bishop",
         "tier": 5,
@@ -431,7 +431,7 @@
     {
       "id": 683889763,
       "name": "Kaczmarson01",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 221,
       "winrate": 55.65610859728507,
       "avgDmg": 832,
@@ -444,7 +444,7 @@
     {
       "id": 682762344,
       "name": "nobek_czolgista",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 493,
       "winrate": 53.54969574036511,
       "avgDmg": 1266,
@@ -458,27 +458,19 @@
       "id": 509343868,
       "name": "hubzur11",
       "role_i18n": "Zastępca dowódcy",
-      "battles": 3737,
-      "winrate": 53.090714476853094,
-      "avgDmg": 929,
-      "topSpg": {
-        "name": "leFH18B2",
-        "tier": 5,
-        "battles": 807
-      }
+      "battles": 0,
+      "winrate": 0,
+      "avgDmg": 0,
+      "topSpg": null
     },
     {
       "id": 502664328,
       "name": "zajaczeks",
       "role_i18n": "Zastępca dowódcy",
-      "battles": 2641,
-      "winrate": 50.8898144642181,
-      "avgDmg": 901,
-      "topSpg": {
-        "name": "G.W. Tiger",
-        "tier": 9,
-        "battles": 411
-      }
+      "battles": 0,
+      "winrate": 0,
+      "avgDmg": 0,
+      "topSpg": null
     },
     {
       "id": 580970642,
@@ -496,7 +488,7 @@
     {
       "id": 511362195,
       "name": "Ceramika_",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 745,
       "winrate": 45.100671140939596,
       "avgDmg": 720,
@@ -652,7 +644,7 @@
     {
       "id": 551910619,
       "name": "ZooMek19",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 449,
       "winrate": 50.11135857461024,
       "avgDmg": 1526,
@@ -665,7 +657,7 @@
     {
       "id": 500867816,
       "name": "YETI13_DiNX",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 4260,
       "winrate": 52.76995305164319,
       "avgDmg": 1279,
@@ -678,7 +670,7 @@
     {
       "id": 557416169,
       "name": "xG0dLikE_N7",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 1621,
       "winrate": 50.0308451573103,
       "avgDmg": 1293,
@@ -731,13 +723,13 @@
       "id": 697169137,
       "name": "Sokyre_The_White_Goat",
       "role_i18n": "Rekrut",
-      "battles": 2,
-      "winrate": 100,
-      "avgDmg": 1609,
+      "battles": 7,
+      "winrate": 85.71428571428571,
+      "avgDmg": 1922,
       "topSpg": {
         "name": "FV207",
         "tier": 8,
-        "battles": 2
+        "battles": 7
       }
     },
     {
@@ -756,7 +748,7 @@
     {
       "id": 535854328,
       "name": "TheMatteo",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 977,
       "winrate": 51.27942681678608,
       "avgDmg": 838,
@@ -886,7 +878,7 @@
     {
       "id": 500609308,
       "name": "Skill_w_szufladzie",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 2003,
       "winrate": 50.42436345481778,
       "avgDmg": 1373,
@@ -964,7 +956,7 @@
     {
       "id": 519754578,
       "name": "xNotek",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 595,
       "winrate": 51.26050420168067,
       "avgDmg": 1021,
@@ -1025,7 +1017,7 @@
     {
       "id": 543715681,
       "name": "PolowicZ_IGL",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 2460,
       "winrate": 52.72357723577235,
       "avgDmg": 1174,
@@ -1090,7 +1082,7 @@
     {
       "id": 504293742,
       "name": "YabaDabaDooooooooooo",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 3137,
       "winrate": 52.7574115396876,
       "avgDmg": 1323,
@@ -1103,7 +1095,7 @@
     {
       "id": 500474089,
       "name": "Elar__",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 5076,
       "winrate": 49.743892828999215,
       "avgDmg": 1468,
@@ -1168,7 +1160,7 @@
     {
       "id": 518806411,
       "name": "lemierkos",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 943,
       "winrate": 49.52279957582185,
       "avgDmg": 764,
@@ -1220,7 +1212,7 @@
     {
       "id": 516350364,
       "name": "BuRzaFaMe",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 1084,
       "winrate": 53.96678966789668,
       "avgDmg": 949,
@@ -1337,7 +1329,7 @@
     {
       "id": 525362627,
       "name": "_imT3D3K",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Szer.",
       "battles": 1219,
       "winrate": 47.08777686628384,
       "avgDmg": 555,
@@ -1390,8 +1382,8 @@
       "id": 505811922,
       "name": "_Pif_Paf1978",
       "role_i18n": "Szer.",
-      "battles": 6778,
-      "winrate": 49.601652404839186,
+      "battles": 6780,
+      "winrate": 49.60176991150442,
       "avgDmg": 1316,
       "topSpg": {
         "name": "T92 HMC",
