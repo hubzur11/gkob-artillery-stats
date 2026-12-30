@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T16:52:16.121Z",
+  "lastUpdated": "2026-12-30T22:40:33.545Z",
   "dailyDate": "2026-12-30",
   "monthlyDate": "2026-12",
   "daily": {
@@ -341,8 +341,8 @@
       "id": 542241836,
       "name": "wombat__maly",
       "role_i18n": "Szer.",
-      "battles": 1528,
-      "winrate": 47.90575916230366,
+      "battles": 1529,
+      "winrate": 47.87442773054284,
       "avgDmg": 808,
       "topSpg": {
         "name": "Bishop",
@@ -484,9 +484,9 @@
       "id": 580970642,
       "name": "PABLITTO_pk",
       "role_i18n": "Szer.",
-      "battles": 285,
-      "winrate": 48.07017543859649,
-      "avgDmg": 864,
+      "battles": 289,
+      "winrate": 48.09688581314879,
+      "avgDmg": 867,
       "topSpg": {
         "name": "S-51",
         "tier": 7,
@@ -731,13 +731,13 @@
       "id": 697169137,
       "name": "Sokyre_The_White_Goat",
       "role_i18n": "Rekrut",
-      "battles": 7,
-      "winrate": 85.71428571428571,
-      "avgDmg": 1922,
+      "battles": 13,
+      "winrate": 76.92307692307693,
+      "avgDmg": 1560,
       "topSpg": {
         "name": "FV207",
         "tier": 8,
-        "battles": 7
+        "battles": 13
       }
     },
     {
