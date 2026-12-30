@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T08:58:13.828Z",
+  "lastUpdated": "2026-12-30T16:52:16.121Z",
   "dailyDate": "2026-12-30",
   "monthlyDate": "2026-12",
   "daily": {
@@ -1026,9 +1026,9 @@
       "id": 543715681,
       "name": "PolowicZ_IGL",
       "role_i18n": "Szer.",
-      "battles": 2460,
-      "winrate": 52.72357723577235,
-      "avgDmg": 1174,
+      "battles": 2467,
+      "winrate": 52.736116740980954,
+      "avgDmg": 1176,
       "topSpg": {
         "name": "SU-14-1",
         "tier": 7,
@@ -1377,13 +1377,13 @@
       "id": 509860088,
       "name": "GinekologTwojejStarej",
       "role_i18n": "Szer.",
-      "battles": 4797,
-      "winrate": 49.17656868876381,
-      "avgDmg": 998,
+      "battles": 4805,
+      "winrate": 49.240374609781476,
+      "avgDmg": 999,
       "topSpg": {
         "name": "G.W. Panther",
         "tier": 7,
-        "battles": 576
+        "battles": 577
       }
     },
     {
