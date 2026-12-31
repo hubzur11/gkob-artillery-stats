@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T03:24:41.092Z",
+  "lastUpdated": "2026-12-31T11:55:09.944Z",
   "dailyDate": "2026-12-31",
   "monthlyDate": "2026-12",
   "daily": {
@@ -978,8 +978,8 @@
       "id": 552540501,
       "name": "Nobek30",
       "role_i18n": "Szer.",
-      "battles": 1217,
-      "winrate": 52.259654889071484,
+      "battles": 1219,
+      "winrate": 52.25594749794914,
       "avgDmg": 1172,
       "topSpg": {
         "name": "Conqueror GC",
