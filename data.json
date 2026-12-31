@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T11:55:09.944Z",
+  "lastUpdated": "2026-12-31T19:29:26.886Z",
   "dailyDate": "2026-12-31",
   "monthlyDate": "2026-12",
   "daily": {
@@ -48,6 +48,7 @@
     "510826701": 1557,
     "511262566": 561,
     "511362195": 745,
+    "511372896": 3617,
     "511613372": 522,
     "511739797": 2530,
     "512362324": 2692,
@@ -57,7 +58,6 @@
     "517088569": 5104,
     "518289414": 1654,
     "518806411": 943,
-    "519175618": 982,
     "519181590": 615,
     "519675313": 2336,
     "519754578": 595,
@@ -150,6 +150,7 @@
     "510826701": 1557,
     "511262566": 561,
     "511362195": 745,
+    "511372896": 3617,
     "511613372": 522,
     "511739797": 2529,
     "512362324": 2692,
@@ -159,7 +160,6 @@
     "517088569": 5103,
     "518289414": 1654,
     "518806411": 943,
-    "519175618": 982,
     "519181590": 615,
     "519675313": 2332,
     "519754578": 595,
@@ -328,9 +328,9 @@
       "id": 542241836,
       "name": "wombat__maly",
       "role_i18n": "Szer.",
-      "battles": 1529,
-      "winrate": 47.87442773054284,
-      "avgDmg": 808,
+      "battles": 1536,
+      "winrate": 47.8515625,
+      "avgDmg": 809,
       "topSpg": {
         "name": "Bishop",
         "tier": 5,
@@ -341,8 +341,8 @@
       "id": 512665137,
       "name": "marek98765432",
       "role_i18n": "Szer.",
-      "battles": 3744,
-      "winrate": 52.32371794871795,
+      "battles": 3745,
+      "winrate": 52.336448598130836,
       "avgDmg": 1085,
       "topSpg": {
         "name": "T92 HMC",
@@ -416,6 +416,19 @@
       }
     },
     {
+      "id": 511372896,
+      "name": "VADER_EXE",
+      "role_i18n": "Rekrut",
+      "battles": 3617,
+      "winrate": 48.410284766380975,
+      "avgDmg": 859,
+      "topSpg": {
+        "name": "Conqueror GC",
+        "tier": 10,
+        "battles": 618
+      }
+    },
+    {
       "id": 683889763,
       "name": "Kaczmarson01",
       "role_i18n": "Szer.",
@@ -471,9 +484,9 @@
       "id": 580970642,
       "name": "PABLITTO_pk",
       "role_i18n": "Szer.",
-      "battles": 289,
-      "winrate": 48.09688581314879,
-      "avgDmg": 867,
+      "battles": 294,
+      "winrate": 47.95918367346938,
+      "avgDmg": 888,
       "topSpg": {
         "name": "S-51",
         "tier": 7,
@@ -536,9 +549,9 @@
       "id": 573225140,
       "name": "Misiek17_2020",
       "role_i18n": "Szer.",
-      "battles": 426,
-      "winrate": 53.755868544600936,
-      "avgDmg": 540,
+      "battles": 428,
+      "winrate": 53.50467289719626,
+      "avgDmg": 542,
       "topSpg": {
         "name": "M12",
         "tier": 7,
@@ -978,9 +991,9 @@
       "id": 552540501,
       "name": "Nobek30",
       "role_i18n": "Szer.",
-      "battles": 1219,
-      "winrate": 52.25594749794914,
-      "avgDmg": 1172,
+      "battles": 1224,
+      "winrate": 52.04248366013072,
+      "avgDmg": 1174,
       "topSpg": {
         "name": "Conqueror GC",
         "tier": 10,
@@ -1009,13 +1022,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3229,
-      "winrate": 52.152369154537006,
+      "battles": 3230,
+      "winrate": 52.13622291021672,
       "avgDmg": 1410,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 656
+        "battles": 657
       }
     },
     {
@@ -1318,25 +1331,12 @@
       }
     },
     {
-      "id": 519175618,
-      "name": "Aizen1",
-      "role_i18n": "Szer.",
-      "battles": 982,
-      "winrate": 50,
-      "avgDmg": 802,
-      "topSpg": {
-        "name": "Conqueror GC",
-        "tier": 10,
-        "battles": 218
-      }
-    },
-    {
       "id": 525362627,
       "name": "_imT3D3K",
       "role_i18n": "Szer.",
-      "battles": 1220,
-      "winrate": 47.13114754098361,
-      "avgDmg": 556,
+      "battles": 1221,
+      "winrate": 47.174447174447174,
+      "avgDmg": 557,
       "topSpg": {
         "name": "M40/M43",
         "tier": 8,
