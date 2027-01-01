@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T17:56:22.935Z",
+  "lastUpdated": "2027-01-01T23:14:11.270Z",
   "dailyDate": "2027-01-01",
   "monthlyDate": "2027-01",
   "daily": {
@@ -482,9 +482,9 @@
       "id": 580970642,
       "name": "PABLITTO_pk",
       "role_i18n": "Szer.",
-      "battles": 294,
-      "winrate": 47.95918367346938,
-      "avgDmg": 888,
+      "battles": 298,
+      "winrate": 47.98657718120805,
+      "avgDmg": 893,
       "topSpg": {
         "name": "S-51",
         "tier": 7,
@@ -573,9 +573,9 @@
       "id": 547588801,
       "name": "EnWidiaDziForsRTX",
       "role_i18n": "Rekrut",
-      "battles": 116,
-      "winrate": 51.724137931034484,
-      "avgDmg": 1185,
+      "battles": 118,
+      "winrate": 50.847457627118644,
+      "avgDmg": 1186,
       "topSpg": {
         "name": "M40/M43",
         "tier": 8,
@@ -976,9 +976,9 @@
       "id": 552540501,
       "name": "Nobek30",
       "role_i18n": "Szer.",
-      "battles": 1226,
-      "winrate": 52.039151712887445,
-      "avgDmg": 1173,
+      "battles": 1229,
+      "winrate": 52.07485760781123,
+      "avgDmg": 1172,
       "topSpg": {
         "name": "Conqueror GC",
         "tier": 10,
@@ -1033,8 +1033,8 @@
       "id": 501395299,
       "name": "rafiko",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 21700,
-      "winrate": 51.718894009216584,
+      "battles": 21703,
+      "winrate": 51.72096023591208,
       "avgDmg": 1219,
       "topSpg": {
         "name": "FV3805",
