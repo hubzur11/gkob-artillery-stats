@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T09:15:47.386Z",
+  "lastUpdated": "2027-01-01T17:56:22.935Z",
   "dailyDate": "2027-01-01",
   "monthlyDate": "2027-01",
   "daily": {
@@ -547,9 +547,9 @@
       "id": 573225140,
       "name": "Misiek17_2020",
       "role_i18n": "Szer.",
-      "battles": 428,
-      "winrate": 53.50467289719626,
-      "avgDmg": 542,
+      "battles": 429,
+      "winrate": 53.613053613053616,
+      "avgDmg": 541,
       "topSpg": {
         "name": "M12",
         "tier": 7,
@@ -625,8 +625,8 @@
       "id": 502604499,
       "name": "Binio_1978",
       "role_i18n": "Szer.",
-      "battles": 7613,
-      "winrate": 51.80612110862997,
+      "battles": 7615,
+      "winrate": 51.79251477347341,
       "avgDmg": 1229,
       "topSpg": {
         "name": "M53/M55",
@@ -729,9 +729,9 @@
       "id": 504311543,
       "name": "_TheStig_",
       "role_i18n": "Rekrut",
-      "battles": 3115,
-      "winrate": 48.796147672552166,
-      "avgDmg": 991,
+      "battles": 3117,
+      "winrate": 48.82900224574912,
+      "avgDmg": 992,
       "topSpg": {
         "name": "212A",
         "tier": 9,
@@ -1007,13 +1007,13 @@
       "id": 533428061,
       "name": "L0vek_Okrutnik",
       "role_i18n": "Oficer werbunkowy",
-      "battles": 3233,
-      "winrate": 52.11877513145685,
+      "battles": 3234,
+      "winrate": 52.10265924551639,
       "avgDmg": 1410,
       "topSpg": {
         "name": "T92 HMC",
         "tier": 10,
-        "battles": 659
+        "battles": 660
       }
     },
     {
@@ -1332,13 +1332,13 @@
       "id": 501874633,
       "name": "TomassoPL",
       "role_i18n": "Szer.",
-      "battles": 2365,
-      "winrate": 48.837209302325576,
+      "battles": 2366,
+      "winrate": 48.85883347421809,
       "avgDmg": 1230,
       "topSpg": {
         "name": "Conqueror GC",
         "tier": 10,
-        "battles": 944
+        "battles": 945
       }
     },
     {
