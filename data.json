@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T11:57:38.843Z",
+  "lastUpdated": "2027-01-02T17:57:40.057Z",
   "dailyDate": "2027-01-02",
   "monthlyDate": "2027-01",
   "daily": {
@@ -482,9 +482,9 @@
       "id": 580970642,
       "name": "PABLITTO_pk",
       "role_i18n": "Szer.",
-      "battles": 299,
-      "winrate": 48.16053511705686,
-      "avgDmg": 897,
+      "battles": 307,
+      "winrate": 48.534201954397396,
+      "avgDmg": 908,
       "topSpg": {
         "name": "S-51",
         "tier": 7,
@@ -1045,7 +1045,7 @@
     {
       "id": 511262566,
       "name": "Tanku_0806",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 561,
       "winrate": 47.23707664884135,
       "avgDmg": 673,
