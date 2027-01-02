@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T04:43:32.210Z",
+  "lastUpdated": "2027-01-02T11:57:38.843Z",
   "dailyDate": "2027-01-02",
   "monthlyDate": "2027-01",
   "daily": {
@@ -208,7 +208,7 @@
     {
       "id": 510038020,
       "name": "Gicek03",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 1617,
       "winrate": 52.195423623995055,
       "avgDmg": 1142,
@@ -260,7 +260,7 @@
     {
       "id": 505734672,
       "name": "Goolus",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 2602,
       "winrate": 52.305918524212146,
       "avgDmg": 1247,
@@ -273,7 +273,7 @@
     {
       "id": 714161174,
       "name": "Zakolini9kPrykPL4YeR",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 28,
       "winrate": 50,
       "avgDmg": 857,
@@ -312,7 +312,7 @@
     {
       "id": 583059489,
       "name": "insallahSIUU",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 227,
       "winrate": 43.17180616740088,
       "avgDmg": 780,
@@ -351,7 +351,7 @@
     {
       "id": 500508215,
       "name": "Kachel123",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 8349,
       "winrate": 50.664750269493354,
       "avgDmg": 1429,
@@ -377,7 +377,7 @@
     {
       "id": 505285183,
       "name": "green_warriorr",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 1157,
       "winrate": 48.57389801210026,
       "avgDmg": 1062,
@@ -482,9 +482,9 @@
       "id": 580970642,
       "name": "PABLITTO_pk",
       "role_i18n": "Szer.",
-      "battles": 298,
-      "winrate": 47.98657718120805,
-      "avgDmg": 893,
+      "battles": 299,
+      "winrate": 48.16053511705686,
+      "avgDmg": 897,
       "topSpg": {
         "name": "S-51",
         "tier": 7,
@@ -507,7 +507,7 @@
     {
       "id": 530651811,
       "name": "Ukradne_Ci_Strych_BRO",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 1286,
       "winrate": 52.41057542768274,
       "avgDmg": 1050,
@@ -559,7 +559,7 @@
     {
       "id": 566402742,
       "name": "Havieron",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 228,
       "winrate": 46.05263157894737,
       "avgDmg": 875,
@@ -573,9 +573,9 @@
       "id": 547588801,
       "name": "EnWidiaDziForsRTX",
       "role_i18n": "Rekrut",
-      "battles": 119,
-      "winrate": 51.26050420168067,
-      "avgDmg": 1185,
+      "battles": 121,
+      "winrate": 51.2396694214876,
+      "avgDmg": 1191,
       "topSpg": {
         "name": "M40/M43",
         "tier": 8,
@@ -689,7 +689,7 @@
     {
       "id": 562483434,
       "name": "kokolifx414",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Rezerwista",
       "battles": 387,
       "winrate": 55.297157622739014,
       "avgDmg": 844,
@@ -754,7 +754,7 @@
     {
       "id": 500257019,
       "name": "Ryb4",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Rezerwista",
       "battles": 923,
       "winrate": 49.29577464788733,
       "avgDmg": 800,
@@ -910,7 +910,7 @@
     {
       "id": 502382396,
       "name": "Pancake_OG",
-      "role_i18n": "Rekrut",
+      "role_i18n": "Rezerwista",
       "battles": 871,
       "winrate": 51.77956371986223,
       "avgDmg": 1121,
@@ -976,9 +976,9 @@
       "id": 552540501,
       "name": "Nobek30",
       "role_i18n": "Szer.",
-      "battles": 1229,
-      "winrate": 52.07485760781123,
-      "avgDmg": 1172,
+      "battles": 1239,
+      "winrate": 52.21953188054883,
+      "avgDmg": 1171,
       "topSpg": {
         "name": "Conqueror GC",
         "tier": 10,
@@ -1020,8 +1020,8 @@
       "id": 543715681,
       "name": "PolowicZ_IGL",
       "role_i18n": "Szer.",
-      "battles": 2467,
-      "winrate": 52.736116740980954,
+      "battles": 2470,
+      "winrate": 52.71255060728745,
       "avgDmg": 1176,
       "topSpg": {
         "name": "SU-14-1",
@@ -1422,7 +1422,7 @@
     {
       "id": 576085989,
       "name": "Dzela1145",
-      "role_i18n": "Szer.",
+      "role_i18n": "Rezerwista",
       "battles": 89,
       "winrate": 49.43820224719101,
       "avgDmg": 753,
